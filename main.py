@@ -1,28 +1,9 @@
 import os
-out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+out = os.environ.get('MAKEFUN_OUTPUT_DIR', '/output')
 os.makedirs(out, exist_ok=True)
-
-recipe = """Loaded Veggie Scramble
-
-Ingredients (1 serving):
-- 2 eggs
-- 1/2 cup frozen mixed veg (peas, carrots, corn)
-- 2 tbsp milk or water
-- 1 tbsp butter or oil
-- Salt, pepper, pinch of garlic powder
-- (optional) 1 slice bread for toast
-
-Steps:
-1. Heat butter in a pan over medium heat until melted.
-2. Add frozen veg, stir, cook 2 min until thawed and hot.
-3. Crack eggs into pan, season with salt, pepper, garlic powder.
-4. Scramble eggs with veg together, breaking yolks, cook 3-4 min until set.
-5. Toast bread if using. Plate and serve hot.
-
-Protein: ~24g per serving
-
-Ready in under 10 minutes with one pan. Cheap, filling, and actually tastes good."""
-
-path = os.path.join(out, "entry.txt")
-with open(path, "w", encoding="utf-8") as f:
+path = os.path.join(out, 'entry.txt')
+recipe = 'The Fridge Raid Slammer\n\nIngredients (serves 1):\n- 2 eggs\n- 1/2 cup frozen mixed vegetables (peas, carrots, corn)\n- 2 tbsp milk or water\n- 1 tbsp butter or oil\n- 1/4 cup shredded cheddar or mozzarella (optional)\n- Salt, pepper, and a pinch of garlic powder\n\nSteps:\n1. Melt butter in a pan over medium heat.\n2. Add frozen veg, stir, cook 2 min until heated through.\n3. Crack eggs into the pan, season with salt, pepper, and garlic powder.\n4. Scramble everything together, breaking yolks as you stir.\n5. When nearly set, scatter cheese on top and let it melt.\n6. Slide onto a plate and eat right away.\n\nProtein: ~24g per serving. Ready in 10 minutes with one pan.\n'
+# Write recipe to output file
+with open(path, 'w', encoding='utf-8') as f:
+    # Write with newline so the file ends cleanly
     f.write(recipe)
